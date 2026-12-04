@@ -1,12 +1,12 @@
 {
-    "version": "10.9.0-7204-c2f393fb6",
+    "version": "10.9.0-7205-3f5bfa632",
     "description": "Visual Pinball BGFX Standalone (nightly)",
     "homepage": "https://github.com/vpinball/vpinball",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://nightly.link/vpinball/vpinball/workflows/vpinball/master/VPinballX_BGFX-10.9.0-7204-c2f393fb6-windows-standalone-x64-Release.zip#/VPinballX_BGFX.zip",
-            "hash": "78c93c30b47fdd4bbe997349016be2c33ec785228d3a823a3ad7665466e8ae1f"
+            "url": "https://nightly.link/vpinball/vpinball/workflows/vpinball/master/VPinballX_BGFX-10.9.0-7205-3f5bfa632-windows-standalone-x64-Release.zip#/VPinballX_BGFX.zip",
+            "hash": "6416859207facca33f80601ff08d575f744a2b20eb149c7a98d3668f3b594d5a"
         }
     },
     "bin": "VPinballX_BGFX64.exe",
